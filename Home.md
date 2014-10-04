@@ -4,7 +4,7 @@ Graphmod is a tool for visualizing the dependencies between Haskell modules, usi
 
 ## Examples
 
-You may use `--help` to see a full list of options for the program. This Section provides some examples to give you a feel for how to use the program and to see what the output looks like:
+You may use `--help` to see a full list of options for the program. This Section provides some examples to give you a feel for how to use the program and to see what the output looks like.
 
 
 ### The `aeson` library
